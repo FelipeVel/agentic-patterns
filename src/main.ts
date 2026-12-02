@@ -5,6 +5,7 @@ import { reflectionMain } from './patterns/03-reflection/reflection.js';
 import { reActSimpleMain } from './patterns/04-react/react.js';
 import { promptChainingMain } from './patterns/05-prompt-chaining/prompt-chaining.js';
 import { planAndExecuteMain } from './patterns/06-plan-execute/plan-execute.js';
+import { routingMain } from './patterns/08-routing/multi-routing.js';
 // import { getMessageFromModel } from './actions/get-message-model.js';
 
 console.clear();
@@ -15,4 +16,6 @@ console.clear();
 // await reflectionMain();
 // await reActSimpleMain();
 // await promptChainingMain();
-await planAndExecuteMain();
+// await planAndExecuteMain();
+// await codeActMain();
+await routingMain();
